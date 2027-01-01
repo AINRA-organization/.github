@@ -18,7 +18,7 @@ Today this is a test network on test keys. The real root will be made in a publi
 | The code: the core in Rust, with TypeScript and Python packages | [ainra](https://github.com/AINRA-organization/ainra) |
 | The Standard, which every registrar and every checker follows | [ainra.org/standard](https://ainra.org/standard.html) |
 | Every decision we made, with what we rejected and why | [DECISIONS.md](https://github.com/AINRA-organization/ainra/blob/main/docs/DECISIONS.md) |
-| Every fault we found in our own work, and which versions it touched | [SECURITY-ADVISORIES.md](https://github.com/AINRA-organization/ainra/blob/main/SECURITY-ADVISORIES.md) |
+| Every security fault we have published, with the versions it touched | [SECURITY.md](https://github.com/AINRA-organization/ainra/blob/main/SECURITY.md) |
 | How to check that a release really came from us | [RELEASE-VERIFY.md](https://github.com/AINRA-organization/ainra/blob/main/RELEASE-VERIFY.md) |
 
 Install the checker with `npm i @ainra/sdk` or `pip install ainra`.
@@ -26,8 +26,8 @@ Install the checker with `npm i @ainra/sdk` or `pip install ainra`.
 ## How it is tested
 
 The Rust, TypeScript and Python checkers were written separately. They have to give the same answer, for the same reason, on more
-than 1,200 test passports, and most of those are broken on purpose. Releases are signed. You can build one yourself and
-compare the files byte for byte.
+than 1,200 test passports, and most of those are broken on purpose. Releases are signed. You can rebuild the test
+passports and samples yourself and compare them byte for byte. For the program itself we can't promise that yet.
 
 ## Who builds it
 
